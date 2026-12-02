@@ -1,0 +1,17 @@
+# Laravel
+/frontend/.env
+/frontend/vendor/
+/frontend/node_modules/
+/frontend/storage/*.key
+
+# Golang
+/backend/.env
+/backend/*.exe
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
